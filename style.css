@@ -1,0 +1,144 @@
+🔹 CSS (put in CodePen CSS panel)
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #f4f6f9;
+
+  color: #333;
+
+}
+
+header {
+
+  background: #4a90e2;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 2rem 1rem;
+
+  border-radius: 0 0 25px 25px;
+
+}
+
+header h1 {
+
+  margin: 0;
+
+  font-size: 2.2rem;
+
+}
+
+nav a {
+
+  margin: 0 15px;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+main {
+
+  padding: 2rem;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+section {
+
+  margin-bottom: 2rem;
+
+  background: white;
+
+  padding: 1.5rem;
+
+  border-radius: 15px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.card {
+
+  background: #fafafa;
+
+  padding: 1rem;
+
+  margin: 1rem 0;
+
+  border-radius: 12px;
+
+  border: 1px solid #ddd;
+
+}
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+form input, form textarea, form button {
+
+  margin: 8px 0;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ccc;
+
+}
+
+form button {
+
+  background: #4a90e2;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+}
+
+form button:hover {
+
+  background: #357ab7;
+}
+
+footer {
+
+  text-align: center;
+
+  background: #333;
+
+  color: white;
+
+  padding: 1rem;
+
+  border-radius: 25px 25px 0 0;
+
+}
